@@ -2,7 +2,7 @@
 <h3 align="center">Applied AI Engineer | Full-Stack & Flutter Developer | Tech Entrepreneur</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=18&pause=900&color=38BDF8&center=true&vCenter=true&width=560&height=45&lines=Applied+AI+Engineer+🤖;Full-Stack+%26+Flutter+Developer+🚀;LLMs+%7C+RAG+%7C+Agentic+Workflows;MCA+(AI+%26+ML)+%40+Shobhit+University;Co-founder+of+ParivartanX" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=18&pause=900&color=38BDF8&center=true&vCenter=true&width=560&height=45&lines=Applied+AI+Engineer+🤖;Full-Stack+%26+Flutter+Developer+🚀;LLMs+%7C+RAG+%7C+Agentic+Workflows;Co-founder+of+ParivartanX" alt="Typing SVG">
 </p>
 
 ---
