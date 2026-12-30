@@ -10,7 +10,6 @@
 ### 👩‍💻 About Me
 
 - 🤖 **Applied AI Engineer** & Full-Stack / Flutter Developer with **3+ years** and **15+ shipped projects**
-- 🎓 Pursuing **MCA in AI & ML** at **Shobhit University** *(2026–2028)* | **BCA** from **IGNOU** *(2025)*
 - 🧠 Skilled in `TypeScript`, `Next.js`, `NestJS`, `Flutter`, `PostgreSQL`, `LLMs`, `RAG` & `Agentic Workflows`
 - 🏢 Co-founder of [**ParivartanX**](https://parivartanx.com)
 - 💻 Passionate about building seamless UI/UX and scalable AI-powered systems
